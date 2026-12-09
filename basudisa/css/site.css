@@ -603,3 +603,13 @@ main{ overflow-x:clip; }
 @keyframes bump{ 35%{ transform:scale(1.08); } }
 @keyframes gearKick{ from{ transform:rotate(-180deg); } }
 @media (max-width:480px){ .qpill{ right:90px; bottom:29px; } .wa-float{ right:18px; bottom:22px; } }
+
+/* ---------- Basudisa: todas las marcas ---------- */
+.logos{ flex-direction:column; align-items:flex-start; }
+.logos__list{ --base:30px; width:100%; display:grid; grid-template-columns:repeat(auto-fill,minmax(92px,1fr)); gap:26px 18px; justify-items:center; align-items:center; }
+.logo__txt{ font-family:var(--ff-display); font-weight:700; text-transform:uppercase; letter-spacing:.06em; line-height:1; white-space:nowrap; font-size:15px; }
+.brand-tile__logo .logo__txt{ font-size:1.5rem; }
+.chip__logo .logo__txt{ font-size:20px; }
+.brands{ grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); }
+@media (max-width:560px){ .brands{ grid-template-columns:repeat(2,1fr); } .brand-tile__logo .logo__txt{ font-size:1.1rem; } }
+.brand-tile__foot{ flex-direction:column; align-items:flex-start; gap:6px; }

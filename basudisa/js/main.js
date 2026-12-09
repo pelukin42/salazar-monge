@@ -11,7 +11,7 @@
    -------------------------------------------------------------------------- */
 const SM_ENVIOS           = true;   // Encomiendas y mensajeria en la GAM: lo dice su sitio Wix. Confirmar que sigue vigente.
 const SM_DIRECCIONES      = true;   // Direcciones hidraulicas: pagina "Servicios" de su sitio Wix. Confirmar.
-const SM_MARCAS_REPUESTOS = true;   // ACDelco, Motorcraft, Mopar...: pagina "Marcas" de su sitio Wix. Confirmar.
+const SM_MARCAS_REPUESTOS = false;  // Basudisa: lista de marcas de repuestos sin confirmar.
 const SM_MARCAS_EXTRA     = false;  // Buick, Pontiac, Cadillac y versiones argentina/brasilena: estan en su Wix, pero el cliente no las listo.
 const SM_CITAS_WHATSAPP   = false;  // Solicitud de cita por WhatsApp. Hoy las citas se agendan por telefono.
 
