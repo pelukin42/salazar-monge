@@ -16,35 +16,18 @@
 const NEGOCIO = {
   nombre: 'Basudisa',
 
-  // CONFIRMADO
-  whatsapp: '50684395880',            // formato internacional sin signos (cliente + su sitio Wix)
-  telefonoTaller: '+506 2259-0088',   // citas de taller (cliente). Es tambien el telefono de su ficha de Google
-  direccion: 'Del cementerio de Desamparados 200 sur, 300 oeste y 100 sur',
-  ciudad: 'Desamparados',
-  provincia: 'San José',
-  codigoPostal: '10301',
-  lat: 9.901592,                      // coincide con el Plus Code de su ficha de Google: WW2G+JC
-  lng: -84.07393,
-  mapsUrl: 'https://maps.google.com/?cid=2924783293189263944',
-  wazeUrl: 'https://www.waze.com/ul?ll=9.901592%2C-84.07393&navigate=yes',
-  mapsEmbed: 'https://www.google.com/maps?q=Basudisa%2C%20Desamparados%2C%20San%20Jos%C3%A9&z=16&output=embed',
-  facebook: 'https://www.facebook.com/repuestossalazar.monge',   // enlazado desde su propio sitio Wix
-  tallerDesde: 1981,                  // "Centro de afinamiento automotriz Basudisa" (su sitio Wix)
-  repuestosDesde: 2009,               // (su sitio Wix)
+  // CONFIRMADO (usuario)
+  whatsapp: '50683919352',            // formato internacional sin signos
+  facebook: 'https://www.facebook.com/basudisa/',
 
-  // Resenas: solo el dato publico real de Google (consultado el 16/9/2026).
-  // Actualizar de vez en cuando. No se agregan resenas ni testimonios redactados.
-  google: { rating: '4.4', total: 83, url: 'https://maps.google.com/?cid=2924783293189263944' },
-
-  // [PENDIENTE CONFIRMAR CON CLIENTE] — vacio = no se publica. Ver PENDIENTES-CLIENTE.md
-  email: '',        // su sitio Wix muestra un hotmail: confirmar que lo revisan antes de publicarlo
-  instagram: '',    // existe @taller_salazar_monge: confirmar que es de ellos
-  sitioWeb: '',     // dominio definitivo (canonical y Open Graph)
-
-  // Horario: Google y el sitio Wix NO coinciden. Mientras no se confirme, queda vacio
-  // y el bloque de horario no se dibuja. Formato cuando se confirme:
-  //   { dias: 'Lunes a viernes', d: [1,2,3,4,5], abre: '07:30', cierra: '18:00' },
-  //   { dias: 'Sábado',          d: [6],         abre: '07:45', cierra: '12:00' }
+  // [PENDIENTE CONFIRMAR] — vacio = no se publica
+  telefonoTaller: '',
+  direccion: '', ciudad: '', provincia: '', codigoPostal: '',
+  lat: null, lng: null,
+  mapsUrl: '', wazeUrl: '', mapsEmbed: '',
+  tallerDesde: null, repuestosDesde: null,
+  google: {},
+  email: '', instagram: '', sitioWeb: '',
   horario: []
 };
 
