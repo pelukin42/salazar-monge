@@ -17,7 +17,7 @@ const NEGOCIO = {
   nombre: 'Basudisa',
 
   // CONFIRMADO (usuario)
-  whatsapp: '50683919352',            // formato internacional sin signos
+  whatsapp: '50684839318',            // formato internacional sin signos
   facebook: 'https://www.facebook.com/basudisa/',
 
   // [PENDIENTE CONFIRMAR] — vacio = no se publica
